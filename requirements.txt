@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+PyJWT
+requests
+beautifulsoup4
+lxml
+pandas
+sqlalchemy
+psycopg2-binary
